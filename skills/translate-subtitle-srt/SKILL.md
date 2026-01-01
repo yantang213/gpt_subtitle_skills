@@ -5,10 +5,10 @@ description: Translate a .srt subtitle file by running the local translation scr
 
 # Translate Subtitle SRT
 
-Use the bundled wrapper script to translate a chosen `.srt` file with the existing translation script.
+Use the bundled wrapper script to translate one or more `.srt` files with the existing translation script.
 
 ## Quick use
 
-- Run `scripts/translate_srt.sh <input_srt_path>` to translate the file.
+- Run `scripts/translate_srt.sh <input_srt_path> [more_paths...]` to translate one or more files (max 3 concurrent).
 - The script calls `translation_script/run_translation.py` and relies on its defaults.
 - Keep the skill project-local; do not install to `$CODEX_HOME/skills`.

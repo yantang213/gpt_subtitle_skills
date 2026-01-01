@@ -9,7 +9,7 @@ Use the bundled script to list `.srt` files downloaded within the last 7 days.
 
 ## Quick use
 
-- Run `scripts/find_recent_srt.sh` with no arguments to scan `~/Downloads` and return absolute paths.
+- Run `scripts/find_recent_srt.sh` with no arguments to scan `~/Downloads` and return creation time plus absolute paths.
 - If the user specifies a day window, pass it as the only argument: `scripts/find_recent_srt.sh <days>`.
 - Return absolute paths only; do not include non-`.srt` files.
 - Keep the skill project-local; do not install to `$CODEX_HOME/skills`.

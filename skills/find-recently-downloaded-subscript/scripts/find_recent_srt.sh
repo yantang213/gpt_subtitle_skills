@@ -7,6 +7,5 @@ days="${1:-7}"
 
 dir="$(cd "$dir" && pwd)"
 find "$dir" -type f -name "*.srt" -mtime "-$days" -print0 \
-  | xargs -0 stat -f "%m %N" \
-  | sort -nr \
-  | cut -d' ' -f2-
+  | xargs -0 stat -f "%SB\t%N" -t "%Y-%m-%d %H:%M:%S" \
+  | sort -r

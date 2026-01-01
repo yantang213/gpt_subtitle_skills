@@ -251,7 +251,7 @@ def save_splited_bilingual_srt(subtitles, output_path, use_refined=False):
 
 def main():
     # Configuration
-    API_KEY = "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"  # translation
+    API_KEY = os.environ.get("TRANSLATION_OPEN_ROUNTER_API_KEY")
     #MODEL = "tngtech/deepseek-r1t2-chimera:free"  # Can be changed to other models
     #MODEL = "google/gemini-2.5-flash"  # Can be changed to other models
     MODEL = "deepseek/deepseek-chat-v3-0324"  # Can be changed to other models
@@ -264,7 +264,7 @@ def main():
 
     # Check API key
     if not API_KEY:
-        print("Error: Please set your OpenRouter API key in the API_KEY variable")
+        print("Error: Please set your OpenRouter API key in the TRANSLATION_OPEN_ROUNTER_API_KEY environment variable")
         print("Get your API key from: https://openrouter.ai/keys")
         sys.exit(1)
 
